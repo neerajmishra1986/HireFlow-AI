@@ -67,15 +67,5 @@ streamlit run streamlit/app.py
 Or run the system demonstration:
 ```bash
 python main.py
-```
-
-## 📊 Demo
-
-*Note: Add your screenshots or GIFs here to showcase the system in action.*
-
-- **Dashboard**: High-level overview of system status and data.
-- **Search**: Intuitive interface for finding candidates with natural language.
-- **Evaluation**: AI-driven fit analysis with strengths and gaps.
-
 ---
 **HireFlow** - Transforming recruitment with Intelligence.
